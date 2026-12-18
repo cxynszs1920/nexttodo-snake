@@ -1,0 +1,18 @@
+{
+  "name": { "zh": "贪吃蛇", "en": "Snake" },
+  "description": { "zh": "用上下左右按钮玩贪吃蛇，记录最高分", "en": "Play Snake with direction buttons and keep your best score" },
+  "author": { "name": "cxynszs1920", "url": "https://github.com/cxynszs1920" },
+  "version": "1.0.0",
+  "api": "1.3",
+  "categories": ["tool"],
+  "icon": "icon.svg",
+  "screens": ["phone", "computer"],
+  "pages": [
+    {
+      "id": "snake",
+      "title": { "zh": "贪吃蛇", "en": "Snake" },
+      "icon": "icon.svg",
+      "file": "index.html"
+    }
+  ]
+}

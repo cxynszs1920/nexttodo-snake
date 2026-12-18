@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <main class="snake">
+      <section class="stage">
+        <div class="scores" aria-live="polite">
+          <div class="score"><span id="score-label"></span><strong id="score">000</strong></div>
+          <div class="score"><span id="best-label"></span><strong id="best">000</strong></div>
+        </div>
+        <div class="device">
+          <div class="device-head">
+            <span class="brand">PIXEL SNAKE</span>
+            <span class="power"><i class="led" id="led"></i><span id="status-label"></span></span>
+          </div>
+          <div class="bezel">
+            <div class="screen" id="screen" role="button" tabindex="0">
+              <canvas id="board"></canvas>
+              <div id="overlay" class="overlay" aria-live="polite"></div>
+            </div>
+          </div>
+          <nav class="pad" aria-label="Direction controls">
+            <button class="pad-btn up" data-dir="up" aria-label="Up">▲</button>
+            <div class="pad-row">
+              <button class="pad-btn" data-dir="left" aria-label="Left">◀</button>
+              <button class="pad-btn" data-dir="down" aria-label="Down">▼</button>
+              <button class="pad-btn" data-dir="right" aria-label="Right">▶</button>
+            </div>
+          </nav>
+          <div class="grille" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </section>
+      <p class="hint" id="hint"></p>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
